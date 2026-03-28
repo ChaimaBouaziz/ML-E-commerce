@@ -1,14 +1,17 @@
+# Environnement virtuel
 venv/
+.env/
+
+# Python cache
 __pycache__/
 *.pyc
-*.pyo
-.ipynb_checkpoints/
-*.joblib
-data/raw/*.csv
-data/processed/*.csv
-data/train_test/*.csv
-reports/*.png
+
+# VS Code
+.vscode/
+
+# fichiers système
 .DS_Store
-*.egg-info/
-dist/
-build/
+Thumbs.db
+
+# fichiers secrets
+.env

@@ -128,6 +128,4 @@ CSV brut → Nettoyage → Feature Engineering → Encodage → Scaling → Spli
 
 ---
 
-## Auteur
-
-Projet réalisé dans le cadre du module Machine Learning — GI2.
+Bouaziz chaima GI2
