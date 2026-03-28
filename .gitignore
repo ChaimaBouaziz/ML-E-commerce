@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.joblib
+data/raw/*.csv
+data/processed/*.csv
+data/train_test/*.csv
+reports/*.png
+.DS_Store
+*.egg-info/
+dist/
+build/

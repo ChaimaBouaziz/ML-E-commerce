@@ -1,0 +1,6 @@
+CustomerID,Recency,Frequency,MonetaryTotal,MonetaryAvg,MonetaryStd,TotalQuantity,CustomerTenureDays,Age,SatisfactionScore,SupportTicketsCount,ReturnRatio,Churn_Predicted,Churn_Probability,Churn_Risk_Label,Cluster
+90000,5,20,3500,175,80,500,700,35,5,0,0.02,0,2.0,Faible,0
+90001,200,3,150,50,20,30,60,55,2,5,0.3,0,44.0,Modéré,0
+90002,350,1,80,80,0,10,10,28,1,8,0.5,0,42.0,Modéré,0
+90003,30,15,2200,147,60,300,500,42,4,1,0.05,0,2.0,Faible,0
+90004,120,7,600,86,30,90,200,38,3,2,0.1,0,40.0,Modéré,0
